@@ -39,7 +39,7 @@ public class DataTable {
                                 Blocks.richText(rt -> rt.elements(List.of(RichTextSectionElement.builder()
                                         .elements(List.of(
                                                 RichTextSectionElement.Text.builder()
-                                                        .text("Green")
+                                                        .text("Green ")
                                                         .build(),
                                                 RichTextSectionElement.Text.builder()
                                                         .text("review")

@@ -82,7 +82,7 @@ public class DataTableTest {
                         "elements": [
                           {
                             "type": "text",
-                            "text": "Green"
+                            "text": "Green "
                           },
                           {
                             "type": "text",
