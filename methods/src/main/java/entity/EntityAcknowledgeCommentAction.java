@@ -22,7 +22,7 @@ public class EntityAcknowledgeCommentAction {
         EntityAcknowledgeCommentActionRequest request = EntityAcknowledgeCommentActionRequest.builder()
                 .triggerId("1234567890123.1234567890123.abcdef01234567890abcdef012345689")
                 .comment(EntityComment.builder()
-                        .id("comment-unique-identifier-003")
+                        .id("comment-unique-id-003")
                         .sender(EntityMetadata.EntityPayload.User.builder()
                                 .userId("U123456789")
                                 .build())
@@ -32,7 +32,7 @@ public class EntityAcknowledgeCommentAction {
                                 .build())
                         .timestamp(1741164500)
                         .url("your.app/item/1/comment/3")
-                        .threadRootId("comment-unique-identifier-001")
+                        .threadRootId("comment-unique-id-001")
                         .build())
                 .build();
         EntityAcknowledgeCommentActionResponse response = methods.entityAcknowledgeCommentAction(request);
