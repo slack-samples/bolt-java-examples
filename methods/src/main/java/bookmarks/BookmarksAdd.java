@@ -18,9 +18,9 @@ public class BookmarksAdd {
 
         // Call the bookmarks.add method
         BookmarksAddRequest request = BookmarksAddRequest.builder()
+                .channelId("C123TGZ4XYX")
                 .title("bookmark-example")
                 .type("link")
-                .channelId("C123TGZ4XYX")
                 .link("http://slack.com")
                 .build();
         BookmarksAddResponse response = methods.bookmarksAdd(request);
