@@ -58,6 +58,7 @@ $ mvn compile exec:java -Dexec.mainClass=chat.ChatPostMessage  # Make the reques
 
 - **[bookmarks.add](https://docs.slack.dev/reference/methods/bookmarks.add)**: Add bookmark to a channel. [Implementation](./src/main/java/bookmarks/BookmarksAdd.java).
 - **[bookmarks.edit](https://docs.slack.dev/reference/methods/bookmarks.edit)**: Edit bookmark. [Implementation](./src/main/java/bookmarks/BookmarksEdit.java).
+- **[bookmarks.list](https://docs.slack.dev/reference/methods/bookmarks.list)**: List bookmark for the channel. [Implementation](./src/main/java/bookmarks/BookmarksList.java).
 
 ### canvases
 
