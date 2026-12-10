@@ -18,7 +18,6 @@ public class TodosCreate {
 
         // Call the todos.create method
         TodosCreateRequest request = TodosCreateRequest.builder()
-                .dateDue(1753142400L)
                 .channelId("C0123456789")
                 .messageTs("1752969600.000200")
                 .build();
