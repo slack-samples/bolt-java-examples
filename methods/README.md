@@ -49,6 +49,7 @@ $ mvn compile exec:java -Dexec.mainClass=chat.ChatPostMessage  # Make the reques
 
 - **[assistant.search.context](https://docs.slack.dev/reference/methods/assistant.search.context)**: Searches messages, files, channels and users across your Slack organization. [Implementation](./src/main/java/assistant/search/AssistantSearchContext.java).
 - **[assistant.search.info](https://docs.slack.dev/reference/methods/assistant.search.info)**: Returns search capabilities on a given team. [Implementation](./src/main/java/assistant/search/AssistantSearchInfo.java).
+- **[assistant.threads.setStatus](https://docs.slack.dev/reference/methods/assistant.threads.setStatus)**: Set the status for an AI assistant thread. [Implementation](./src/main/java/assistant/threads/AssistantThreadsSetStatus.java).
 
 ### blocks
 
