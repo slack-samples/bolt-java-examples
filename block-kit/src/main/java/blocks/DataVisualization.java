@@ -158,7 +158,7 @@ public class DataVisualization {
                         .type("line")
                         .series(List.of(
                                 DataVisualizationSeries.builder()
-                                        .name("Dunder Mifflin Infinity Website")
+                                        .name("Infinity Website")
                                         .data(List.of(
                                                 DataVisualizationDataPoint.builder()
                                                         .label("Week 1")
@@ -182,7 +182,7 @@ public class DataVisualization {
                                                         .build()))
                                         .build(),
                                 DataVisualizationSeries.builder()
-                                        .name("Dunder Mifflin In-store")
+                                        .name("In-store")
                                         .data(List.of(
                                                 DataVisualizationDataPoint.builder()
                                                         .label("Week 1")

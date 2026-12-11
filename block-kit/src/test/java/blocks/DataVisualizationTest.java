@@ -175,7 +175,7 @@ public class DataVisualizationTest {
                 "type": "line",
                 "series": [
                   {
-                    "name": "Dunder Mifflin Infinity Website",
+                    "name": "Infinity Website",
                     "data": [
                       {
                         "label": "Week 1",
@@ -200,7 +200,7 @@ public class DataVisualizationTest {
                     ]
                   },
                   {
-                    "name": "Dunder Mifflin In-store",
+                    "name": "In-store",
                     "data": [
                       {
                         "label": "Week 1",
