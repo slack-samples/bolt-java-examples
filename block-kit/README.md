@@ -64,7 +64,9 @@ Read the [docs](https://docs.slack.dev/block-kit/) to learn concepts behind thes
 - **[URL source](https://docs.slack.dev/reference/block-kit/block-elements/url-source-element)**: Displays a URL source for referencing within a task card block. [Implementation](./src/main/java/elements/UrlSource.java).
 - **[User](https://docs.slack.dev/reference/block-kit/block-elements/user-element)**: Renders as a mention of a user. [Implementation](./src/main/java/elements/User.java).
 - **[Usergroup](https://docs.slack.dev/reference/block-kit/block-elements/usergroup-element)**: Renders as a mention of a user group. [Implementation](./src/main/java/elements/UserGroup.java).
+- **[Work object mention](https://docs.slack.dev/reference/block-kit/block-elements/work-object-mention-element)**: Renders as a Work Object reference. [Implementation](./src/main/java/elements/WorkObjectMention.java).
 - **[Workflow button](https://docs.slack.dev/reference/block-kit/block-elements/workflow-button-element)**: Allows users to run a link trigger with customizable inputs. [Implementation](./src/main/java/elements/WorkflowButton.java).
+- **[Workflow mention](https://docs.slack.dev/reference/block-kit/block-elements/workflow-mention-element)**: Renders as a link to a workflow. [Implementation](./src/main/java/elements/WorkflowMention.java).
 
 ### Composition objects
 
