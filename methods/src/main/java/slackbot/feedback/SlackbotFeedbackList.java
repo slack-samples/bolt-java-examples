@@ -18,8 +18,8 @@ public class SlackbotFeedbackList {
 
         // Call the slackbot.feedback.list method
         SlackbotFeedbackListRequest request = SlackbotFeedbackListRequest.builder()
-                .since(1790985600L)
-                .until(1791244800L)
+                .since(System.currentTimeMillis() / 1000 - 7 * 24 * 60 * 60)
+                .until(System.currentTimeMillis() / 1000)
                 .build();
         SlackbotFeedbackListResponse response = methods.slackbotFeedbackList(request);
 
