@@ -11,7 +11,7 @@ import java.util.List;
  */
 public class WorkObjectMention {
     /**
-     * A rich text block with a work object mention in a section.
+     * A rich text block with a Work Object mention in a section.
      */
     public static RichTextBlock example01() {
         RichTextBlock block = Blocks.richText(rt -> rt.elements(List.of(RichTextSectionElement.builder()
