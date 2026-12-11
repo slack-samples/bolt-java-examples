@@ -17,9 +17,11 @@ public class SlackbotTracesList {
         MethodsClient methods = Slack.getInstance().methods(token);
 
         // Call the slackbot.traces.list method
+        long day = 24 * 60 * 60;
+        long until = System.currentTimeMillis() / 1000 - day;
         SlackbotTracesListRequest request = SlackbotTracesListRequest.builder()
-                .since(1790985600L)
-                .until(1791244800L)
+                .since(until - 7 * day)
+                .until(until)
                 .build();
         SlackbotTracesListResponse response = methods.slackbotTracesList(request);
 
