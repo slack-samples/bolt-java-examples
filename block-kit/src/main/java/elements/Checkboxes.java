@@ -16,7 +16,7 @@ import java.util.List;
  */
 public class Checkboxes {
     /**
-     * A section block containing a group of checkboxes.
+     * A modal view with a section block containing a group of checkboxes.
      */
     public static View example01() {
         View view = View.builder()
