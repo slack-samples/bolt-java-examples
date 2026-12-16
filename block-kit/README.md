@@ -41,6 +41,7 @@ Read the [docs](https://docs.slack.dev/block-kit/) to learn concepts behind thes
 - **[Canvas user mention](https://docs.slack.dev/reference/block-kit/block-elements/canvas-user-mention-element)**: Renders as a user mention in canvas content. [Implementation](./src/main/java/elements/CanvasUserMention.java).
 - **[Channel](https://docs.slack.dev/reference/block-kit/block-elements/channel-element)**: Renders as a mention of a channel. [Implementation](./src/main/java/elements/Channel.java).
 - **[Checkboxes](https://docs.slack.dev/reference/block-kit/block-elements/checkboxes-element)**: Allows users to choose multiple items from a list of options. [Implementation](./src/main/java/elements/Checkboxes.java).
+- **[Citation](https://docs.slack.dev/reference/block-kit/block-elements/citation-element)**: Renders as an AI citation (file, external, web, message, or memory). [Implementation](./src/main/java/elements/Citation.java).
 - **[Color](https://docs.slack.dev/reference/block-kit/block-elements/color-element)**: Displays a color swatch from a hex value. [Implementation](./src/main/java/elements/Color.java).
 - **[Date](https://docs.slack.dev/reference/block-kit/block-elements/date-element)**: Displays a formatted, localized date. [Implementation](./src/main/java/elements/Date.java).
 - **[Date picker](https://docs.slack.dev/reference/block-kit/block-elements/date-picker-element)**: Allows users to select a date from a calendar style UI. [Implementation](./src/main/java/elements/DatePicker.java).
@@ -48,10 +49,12 @@ Read the [docs](https://docs.slack.dev/block-kit/) to learn concepts behind thes
 - **[Email input](https://docs.slack.dev/reference/block-kit/block-elements/email-input-element)**: Allows user to enter an email into a single-line field. [Implementation](./src/main/java/elements/EmailInput.java).
 - **[Emoji](https://docs.slack.dev/reference/block-kit/block-elements/emoji-element)**: Displays an emoji. [Implementation](./src/main/java/elements/Emoji.java).
 - **[Feedback buttons](https://docs.slack.dev/reference/block-kit/block-elements/feedback-buttons-element)**: Buttons to indicate positive or negative feedback. [Implementation](./src/main/java/elements/FeedbackButtons.java).
+- **[File](https://docs.slack.dev/reference/block-kit/block-elements/file-element)**: Renders as a link to a Slack file. [Implementation](./src/main/java/elements/File.java).
 - **[File input](https://docs.slack.dev/reference/block-kit/block-elements/file-input-element)**: Allows user to upload files. [Implementation](./src/main/java/elements/FileInput.java).
 - **[Icon button](https://docs.slack.dev/reference/block-kit/block-elements/icon-button-element)**: An icon button to perform actions. [Implementation](./src/main/java/elements/IconButton.java).
 - **[Image](https://docs.slack.dev/reference/block-kit/block-elements/image-element)**: Displays an image as part of a larger block of content. [Implementation](./src/main/java/elements/Image.java).
 - **[Link](https://docs.slack.dev/reference/block-kit/block-elements/link-element)**: Displays a hyperlink. [Implementation](./src/main/java/elements/Link.java).
+- **[List record](https://docs.slack.dev/reference/block-kit/block-elements/list-record-element)**: Renders as a link to a Slack list record. [Implementation](./src/main/java/elements/ListRecord.java).
 - **[Message mention](https://docs.slack.dev/reference/block-kit/block-elements/message-mention-element)**: Renders as a link to a Slack message. [Implementation](./src/main/java/elements/MessageMention.java).
 - **[Multi-select menu](https://docs.slack.dev/reference/block-kit/block-elements/multi-select-menu-element)**: Allows users to select multiple items from a list of options. [Implementation](./src/main/java/elements/MultiSelectMenu.java).
 - **[Number input](https://docs.slack.dev/reference/block-kit/block-elements/number-input-element)**: Allows user to enter a number into a single-line field. [Implementation](./src/main/java/elements/NumberInput.java).
@@ -63,7 +66,9 @@ Read the [docs](https://docs.slack.dev/block-kit/) to learn concepts behind thes
 - **[Rich text preformatted](https://docs.slack.dev/reference/block-kit/block-elements/rich-text-preformatted-element)**: Displays a preformatted rich text element. [Implementation](./src/main/java/elements/RichTextPreformatted.java).
 - **[Rich text quote](https://docs.slack.dev/reference/block-kit/block-elements/rich-text-quote-element)**: Displays a rich text quote block. [Implementation](./src/main/java/elements/RichTextQuote.java).
 - **[Rich text section](https://docs.slack.dev/reference/block-kit/block-elements/rich-text-section-element)**: A section element that holds rich text elements. [Implementation](./src/main/java/elements/RichTextSection.java).
+- **[Salesforce data field](https://docs.slack.dev/reference/block-kit/block-elements/salesforce-data-field-element)**: Renders as a Salesforce data field reference. [Implementation](./src/main/java/elements/SalesforceDataField.java).
 - **[Select menu](https://docs.slack.dev/reference/block-kit/block-elements/select-menu-element)**: Allows users to choose an option from a drop down menu. [Implementation](./src/main/java/elements/SelectMenu.java).
+- **[Tag](https://docs.slack.dev/reference/block-kit/block-elements/tag-element)**: Renders as a colored tag or pill. [Implementation](./src/main/java/elements/Tag.java).
 - **[Team](https://docs.slack.dev/reference/block-kit/block-elements/team-element)**: Renders as a mention of a workspace or team. [Implementation](./src/main/java/elements/Team.java).
 - **[Text](https://docs.slack.dev/reference/block-kit/block-elements/text-element)**: Displays text, optionally with styling. [Implementation](./src/main/java/elements/Text.java).
 - **[Time picker](https://docs.slack.dev/reference/block-kit/block-elements/time-picker-element)**: Allows users to enter numerical data into a single-line field. [Implementation](./src/main/java/elements/TimePicker.java).
