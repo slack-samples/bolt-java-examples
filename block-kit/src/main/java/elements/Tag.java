@@ -12,7 +12,7 @@ import java.util.List;
  */
 public class Tag {
     /**
-     * A rich text block with a tag in a section.
+     * A rich text block with a tag without a color.
      */
     public static RichTextBlock example01() {
         RichTextBlock block = Blocks.richText(rt -> rt.elements(List.of(RichTextSectionElement.builder()
@@ -23,7 +23,7 @@ public class Tag {
     }
 
     /**
-     * A rich text block with colored tags after text in a section.
+     * A rich text block with tags in different colors after a line of text.
      */
     public static RichTextBlock example02() {
         RichTextBlock block = Blocks.richText(rt -> rt.elements(List.of(RichTextSectionElement.builder()
@@ -50,7 +50,7 @@ public class Tag {
     }
 
     /**
-     * A rich text block with a bulleted list of items with status tags.
+     * A rich text block with a bulleted list that has a status tag on each item.
      */
     public static RichTextBlock example03() {
         RichTextBlock block = Blocks.richText(rt -> rt.elements(List.of(RichTextListElement.builder()
