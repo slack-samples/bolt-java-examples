@@ -23,7 +23,7 @@ public class File {
     }
 
     /**
-     * A rich text block with a titled file element in a sentence.
+     * A rich text block with a file element that has a title and URL, inside a sentence.
      */
     public static RichTextBlock example02() {
         RichTextBlock block = Blocks.richText(rt -> rt.elements(List.of(RichTextSectionElement.builder()
