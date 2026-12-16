@@ -96,6 +96,7 @@ $ mvn compile exec:java -Dexec.mainClass=chat.ChatPostMessage  # Make the reques
 
 ### functions
 
+- **[functions.distributions.permissions.add](https://docs.slack.dev/reference/methods/functions.distributions.permissions.add)**: Grant users access to a custom slack function if its permission_type is set to named_entities. [Implementation](./src/main/java/functions/distributions/permissions/FunctionsDistributionsPermissionsAdd.java).
 - **[functions.workflows.steps.list](https://docs.slack.dev/reference/methods/functions.workflows.steps.list)**: List the steps of a specific function of a workflow's versions. [Implementation](./src/main/java/functions/workflows/steps/FunctionsWorkflowsStepsList.java).
 - **[functions.workflows.steps.responses.export](https://docs.slack.dev/reference/methods/functions.workflows.steps.responses.export)**: Download form responses of a workflow. [Implementation](./src/main/java/functions/workflows/steps/responses/FunctionsWorkflowsStepsResponsesExport.java).
 
