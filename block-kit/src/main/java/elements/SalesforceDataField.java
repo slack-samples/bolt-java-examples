@@ -23,7 +23,7 @@ public class SalesforceDataField {
     }
 
     /**
-     * A rich text block with a labeled Salesforce data field in a sentence.
+     * A rich text block with a Salesforce data field that shows its field label.
      */
     public static RichTextBlock example02() {
         RichTextBlock block = Blocks.richText(rt -> rt.elements(List.of(RichTextSectionElement.builder()
