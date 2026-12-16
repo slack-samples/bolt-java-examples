@@ -19,7 +19,7 @@ public class AppsCollaboratorsAdd {
         // Call the apps.collaborators.add method
         AppsCollaboratorsAddRequest request = AppsCollaboratorsAddRequest.builder()
                 .appId("A0123456789")
-                .userId("U12345678")
+                .userId("U0123456789")
                 .build();
         AppsCollaboratorsAddResponse response = methods.appsCollaboratorsAdd(request);
 
