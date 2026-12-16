@@ -56,6 +56,7 @@ $ mvn compile exec:java -Dexec.mainClass=chat.ChatPostMessage  # Make the reques
 - **[apps.disconnectManager](https://docs.slack.dev/reference/methods/apps.disconnectManager)**: Disconnect the manager app from a managed app so it is no longer managed. The managed app's developer regains full control. [Implementation](./src/main/java/apps/AppsDisconnectManager.java).
 - **[apps.icon.set](https://docs.slack.dev/reference/methods/apps.icon.set)**: Sets the app icon. [Implementation](./src/main/java/apps/icon/AppsIconSet.java).
 - **[apps.managed.permissions.set](https://docs.slack.dev/reference/methods/apps.managed.permissions.set)**: Set who can interact with a managed app. Lets the builder who created a managed app on a partner platform configure the app's permissions, using a user token or bot token from the manager app. Permissions can only be set before the app is installed: if the app is already installed, this method makes no change and returns the app's current permissions. [Implementation](./src/main/java/apps/managed/permissions/AppsManagedPermissionsSet.java).
+- **[apps.managed.teamAccess.revoke](https://docs.slack.dev/reference/methods/apps.managed.teamAccess.revoke)**: Revoke a managed app's access to workspaces in an org. The app stays installed on the org, and only the workspace grants named in `team_ids` are removed. [Implementation](./src/main/java/apps/managed/teamAccess/AppsManagedTeamAccessRevoke.java).
 
 ### assistant
 
