@@ -137,3 +137,7 @@ $ mvn compile exec:java -Dexec.mainClass=chat.ChatPostMessage  # Make the reques
 - **[todos.list](https://docs.slack.dev/reference/methods/todos.list)**: Returns the user's to-dos, including messages and files they've saved to act on, manually created to-dos, and Salesforce task to-dos. [Implementation](./src/main/java/todos/TodosList.java).
 - **[todos.update](https://docs.slack.dev/reference/methods/todos.update)**: Updates one of the user's to-dos: mark it complete, reschedule it, snooze it, or retitle a manual to-do. A Salesforce task to-do can only be snoozed or woken with this method. [Implementation](./src/main/java/todos/TodosUpdate.java).
 
+### workflows
+
+- **[workflows.triggers.permissions.add](https://docs.slack.dev/reference/methods/workflows.triggers.permissions.add)**: Allows users to run a trigger that has its permission type set to named_entities. [Implementation](./src/main/java/workflows/triggers/permissions/WorkflowsTriggersPermissionsAdd.java).
+
