@@ -23,7 +23,7 @@ public class ListRecord {
     }
 
     /**
-     * A rich text block with a titled list record element in a sentence.
+     * A rich text block with a list record element that has a record_id, title, and URL, inside a sentence.
      */
     public static RichTextBlock example02() {
         RichTextBlock block = Blocks.richText(rt -> rt.elements(List.of(RichTextSectionElement.builder()
