@@ -140,4 +140,5 @@ $ mvn compile exec:java -Dexec.mainClass=chat.ChatPostMessage  # Make the reques
 ### workflows
 
 - **[workflows.triggers.permissions.add](https://docs.slack.dev/reference/methods/workflows.triggers.permissions.add)**: Allows users to run a trigger that has its permission type set to named_entities. [Implementation](./src/main/java/workflows/triggers/permissions/WorkflowsTriggersPermissionsAdd.java).
+- **[workflows.triggers.permissions.list](https://docs.slack.dev/reference/methods/workflows.triggers.permissions.list)**: Returns the permission type of a trigger and if applicable, includes the entities that have been granted access. [Implementation](./src/main/java/workflows/triggers/permissions/WorkflowsTriggersPermissionsList.java).
 
