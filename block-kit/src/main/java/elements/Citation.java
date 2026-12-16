@@ -11,7 +11,7 @@ import java.util.List;
  */
 public class Citation {
     /**
-     * A rich text block with a file citation in a section.
+     * A rich text block with a citation of a canvas, using a file details object.
      */
     public static RichTextBlock example01() {
         RichTextBlock block = Blocks.richText(rt -> rt.elements(List.of(RichTextSectionElement.builder()
@@ -35,7 +35,7 @@ public class Citation {
     }
 
     /**
-     * A rich text block with web and message citations in a section.
+     * A rich text block with two citations in one answer, using web and message details objects.
      */
     public static RichTextBlock example02() {
         RichTextBlock block = Blocks.richText(rt -> rt.elements(List.of(RichTextSectionElement.builder()
