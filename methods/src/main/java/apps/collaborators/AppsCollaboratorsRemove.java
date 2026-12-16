@@ -19,7 +19,7 @@ public class AppsCollaboratorsRemove {
         // Call the apps.collaborators.remove method
         AppsCollaboratorsRemoveRequest request = AppsCollaboratorsRemoveRequest.builder()
                 .appId("A0123456789")
-                .userId("U12345678")
+                .userId("U0123456789")
                 .build();
         AppsCollaboratorsRemoveResponse response = methods.appsCollaboratorsRemove(request);
 
