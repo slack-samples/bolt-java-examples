@@ -39,7 +39,6 @@ public class PlanTest {
                   },
                   "output": {
                     "type": "rich_text",
-                    "block_id": "viMWO",
                     "elements": [
                       {
                         "type": "rich_text_section",

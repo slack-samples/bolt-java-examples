@@ -20,7 +20,7 @@ public class AuthProvider {
                 .name(BlockCompositions.plainText("Borant"))
                 .description(BlockCompositions.plainText("Get updates from Borant in Slack."))
                 .isConnected(true)
-                .iconUrl("https://example.com/borant-logo.png")
+                .iconUrl("https://docs.slack.dev/img/logos/parrot.png")
                 .disconnectUrl("https://accounts.example.com/disconnect")
                 .connectedIdentity(BlockCompositions.plainText("zev@example.com"))
                 .connectedContext(BlockCompositions.plainText("Borant Corp workspace"))
