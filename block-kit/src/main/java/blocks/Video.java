@@ -21,7 +21,7 @@ public class Video {
                         pt -> pt.text("Slack sure is nifty!").emoji(true)))
                 .videoUrl("https://www.youtube.com/embed/8876OZV_Yy0?feature=oembed&autoplay=1")
                 .altText("Use the Events API to create a dynamic App Home")
-                .thumbnailUrl("https://i.ytimg.com/vi/8876OZV_Yy0/hqdefault.jpg"));
+                .thumbnailUrl("https://docs.slack.dev/img/guides/block-kit/block_kit_changelog_preview.png"));
         return block;
     }
 }

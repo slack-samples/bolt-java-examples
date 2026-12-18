@@ -29,7 +29,6 @@ public class Plan {
                                                 .build()))
                                         .build())
                                 .output(RichTextBlock.builder()
-                                        .blockId("viMWO")
                                         .elements(List.of(RichTextSectionElement.builder()
                                                 .elements(List.of(RichTextSectionElement.Text.builder()
                                                         .text("Profile data loaded")

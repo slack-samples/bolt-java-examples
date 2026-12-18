@@ -29,7 +29,7 @@ public class SlackFile {
     public static ImageBlock example02() {
         ImageBlock block = Blocks.image(i -> i.title(BlockCompositions.plainText("Please enjoy this photo of a kitten"))
                 .blockId("image4")
-                .slackFile(SlackFileObject.builder().id("F0123456").build())
+                .slackFile(SlackFileObject.builder().id("F0123456789").build())
                 .altText("An incredibly cute kitten."));
         return block;
     }

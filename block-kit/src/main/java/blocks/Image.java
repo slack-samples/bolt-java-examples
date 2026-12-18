@@ -14,10 +14,10 @@ public class Image {
      * An image block using image_url.
      */
     public static ImageBlock example01() {
-        ImageBlock block = Blocks.image(i -> i.title(BlockCompositions.plainText("Please enjoy this photo of a kitten"))
+        ImageBlock block = Blocks.image(i -> i.title(BlockCompositions.plainText("Please enjoy this photo of a puppy"))
                 .blockId("image4")
-                .imageUrl("http://placekitten.com/500/500")
-                .altText("An incredibly cute kitten."));
+                .imageUrl("https://docs.slack.dev/img/logos/oslo.png")
+                .altText("A black and tan puppy against a blue background."));
         return block;
     }
 
@@ -40,7 +40,7 @@ public class Image {
     public static ImageBlock example03() {
         ImageBlock block = Blocks.image(i -> i.title(BlockCompositions.plainText("Please enjoy this photo of a kitten"))
                 .blockId("image4")
-                .slackFile(SlackFileObject.builder().id("F0123456").build())
+                .slackFile(SlackFileObject.builder().id("F0123456789").build())
                 .altText("An incredibly cute kitten."));
         return block;
     }
