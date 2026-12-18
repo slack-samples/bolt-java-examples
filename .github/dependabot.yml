@@ -38,6 +38,11 @@ updates:
       default-days: 7
       exclude:
         - "com.slack.api:*"
+    ignore:
+      # https://github.com/slackapi/java-slack-sdk/issues/720
+      - dependency-name: "org.glassfish.tyrus.bundles:tyrus-standalone-client"
+        versions:
+          - "2.x"
     groups:
       slack:
         patterns:
